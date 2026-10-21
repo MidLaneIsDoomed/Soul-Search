@@ -154,19 +154,87 @@
 
 @keyframes soulIMGanimation {
     15% {width: 10vw; height: 10vw; top: 70vh;}
-    25% {top: 71vh; width: 10vw; height: 10vw; }
+    25% {top: 71vh; transform: scale(1); }
     35% {top: 69vh;}
-    45% {top: 70vh; width: 9.5vw; height: 9.5vw; }
-    100% {top: 40vh; width: 0vw; height: 0vw;}
+    45% {top: 70vh; transform: scale(0.95);}
+    100% {top: 40vh; transform: scale(0);}
 }
 #john-soul-img {
     position: absolute;
     display: none;
-    width: 0vw;
-    height: 0vw;  
+    /* width: 0vw;
+    height: 0vw;   */
     justify-self: center;
     align-self: center;
     top: 100vh;
     animation-name: soulIMGanimation;
     animation-duration: 10s;
 }
+
+.container{width: 60px;
+    height: 60px;
+    transform-origin: center bottom;
+    animation: flicker 3ms 200ms ease-in infinite alternate;
+    }
+    .flame{bottom: 0;
+    position:  absolute;
+    border-bottom-right-radius: 50%;
+    border-bottom-left-radius:  50%;
+    border-top-left-radius: 50%;
+    transform: rotate(-45deg) scale(1.5, 1.5);
+    }
+    .yellow{left: 15px;
+    width: 30px;
+    height: 30px;
+    background: gold;
+    box-shadow: 0px 0px 9px 4px
+    gold;
+    }
+    .orange{left: 10px;
+    width: 40px;
+    height: 40px;
+    background-color: orange;
+    box-shadow: 0px 0px 9px 4px orange;
+    }
+    .red{left: 5px;
+    width: 50px;
+    height: 50px;
+    background: orangered;
+    box-shadow: 0px 0px 5px 4px orangered;
+    }
+    .white{
+        left: 15px;
+    bottom: -4px;
+    width: 30px;
+    height: 30px;
+    background: white;
+    box-shadow: 0px 0px 9px 4px white;   
+    
+    }
+    .circle{border-radius: 50%;
+    position: absolute;
+    }
+    .blue{width: 10px;
+    height: 10px;
+    left: 25px;
+    bottom: -25px;
+    background: slateblue;
+    }
+    .black{width: 40px;
+    height: 40px;
+    left: 10px;
+    bottom: -60px;
+    background: black;
+    box-shadow: 0px 0px 15px 10px
+    black;
+    }
+    @keyframes flicker {
+    0%{transform: rotate(-1deg);}
+    20%{transform: rotate(1deg);}
+    40%{transform: rotate(-1deg);}
+    60%{transform: rotate(1deg)
+        scaleY(1.04);}
+    80%{transform: rotate(-2deg)
+        scaleY(0.92);}
+    100%{transform: rotate(1deg);}  
+    }

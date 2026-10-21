@@ -161,6 +161,16 @@ body {
     border-radius: 2vw;
 }
 
+#begin-btn:hover {
+    transform: scale(1.02);
+    transition: 0.2s;
+    opacity: 0.9;
+}
+
+#begin-btn:active {
+    transform: scale(0.97);
+}
+
 .starting-room-navbar {
     display: flex;
     width: 100%;

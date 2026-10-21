@@ -135,7 +135,12 @@ function startGame() {
                                         setTimeout(() => {
 
                                             devilSpeakingBubble.style.opacity = "0";
+                                            
+                                            setTimeout(() => {
 
+                                                johnsSoulIMG.style.display = "none";
+
+                                            }, 1690)
 
                                         }, 2500)
 
