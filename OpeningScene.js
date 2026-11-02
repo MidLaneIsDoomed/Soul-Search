@@ -13,6 +13,14 @@ const whiteFlash = document.getElementById("white-flash");
 
 function startGame() {
 
+    fetch("openingScene.html")
+    .then(response => response.text())
+    .then(html => {
+        openingScene.innerHTML = html;
+    });
+
+    
+
     startingRoom.style.transition = "3s";
     startingRoom.style.opacity = "0";
 
