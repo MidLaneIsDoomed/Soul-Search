@@ -59,6 +59,7 @@ hyperlinks.forEach((Links, currentlink) => {
             setTimeout(() => {
                 roomNumber.style.display = "block";
                 roomNumber.innerHTML =  currentlink + 1
+                startingRoom.style.display = "none";
             },3000)
             setTimeout(() => {
                 roomNumber.style.opacity = "1";
@@ -76,7 +77,7 @@ hyperlinks.forEach((Links, currentlink) => {
 
             }, 5500);
 
-        }, 40000)
+        }, 1000)
 
     });
 

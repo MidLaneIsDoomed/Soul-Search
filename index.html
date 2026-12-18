@@ -6,9 +6,14 @@
     <title>Soul search?</title>
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="OpeningScene.css">
+    <link rel="stylesheet" href="room1.css">
+    <link rel="stylesheet" href="room1.css">
 
     <script src="OpeningScene.js" defer></script>
+    <script src="room1.js" defer></script>
+    <script src="room2.js" defer></script>
     <script src="logic.js" defer></script>
+
 </head>
 <body>
 
@@ -144,7 +149,9 @@
             <img class="johnsRoom" src="images/JohnsRoom.png" alt="">
             <div class="gateways"></div>
 
-            <img id="johns-soul" src="images/Johns soul.png" alt="">
+                <div class="pipe-puzzle-container">
+                    <div class="puzzle-grid" id="puzzleGrid"></div>
+                </div>
             
         </section>
 
@@ -152,6 +159,11 @@
 
             <img class="johnsRoom" src="images/JohnsRoom.png" alt="">
             <div class="gateways"></div>
+
+            <div class="memory-puzzle-container">
+                <div class="memory-grid" id="memoryGrid"></div>
+              </div>
+
         </section>
 
         <section class="rooms" id="room3">

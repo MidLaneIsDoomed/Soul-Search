@@ -1,0 +1,108 @@
+#room1 {
+
+    position: relative;
+
+}
+
+/* Container för själva pusslet - anpassar sig efter er bakgrund/layout */
+.pipe-puzzle-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    max-width: 450px;
+    margin: 0 auto;
+    box-sizing: border-box;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 100;
+    background-color: rgba(41, 41, 41, 0.814);
+    padding: 0.5vw 0.5vw 0.5vw 0.5vw;
+    border-radius: 10px;
+  }
+  
+  .puzzle-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+    width: 100%;
+    aspect-ratio: 1;
+    background: rgba(0, 0, 0, 0.9);
+    padding: 12px;
+    border-radius: 12px;
+  }
+  
+  .tile {
+    position: relative;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 8px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.2s ease, transform 0.1s ease;
+    user-select: none;
+  }
+  
+  .tile:hover {
+    background: rgba(255, 255, 255, 0.12);
+  }
+  
+  .tile:active {
+    transform: scale(0.96);
+  }
+  
+  .tile svg {
+    width: 80%;
+    height: 80%;
+    transition: transform 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  
+  /* Rör-grafik & Ström-effekter */
+  .pipe-bg {
+    fill: none;
+    stroke: rgba(255, 255, 255, 0.2);
+    stroke-width: 12;
+    stroke-linecap: round;
+  }
+  
+  .pipe-active {
+    fill: none;
+    stroke: #00ffcc;
+    stroke-width: 12;
+    stroke-linecap: round;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    filter: drop-shadow(0 0 4px #00ffcc);
+  }
+  
+  .tile.powered .pipe-active {
+    opacity: 1;
+  }
+  
+  /* Start & Mål indikatorer */
+  .tile-start::after,
+  .tile-end::after {
+    content: '';
+    position: absolute;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+  }
+  
+  .tile-start::after {
+    background: #00ffcc;
+    box-shadow: 0 0 8px #00ffcc;
+  }
+  
+  .tile-end::after {
+    background: #ff0055;
+    box-shadow: 0 0 8px #ff0055;
+  }
+  
+  .tile-end.powered::after {
+    background: #00ffcc;
+    box-shadow: 0 0 12px #00ffcc;
+  }
